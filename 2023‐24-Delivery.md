@@ -3,6 +3,24 @@
 
 ### Action points
 
+## 02-09 Week 5 
+### Discussion points
+* numbers dropping off - clashes with assignment
+* Value added by coming to sessions - support and additional explanations
+* good forum activity around the assignment
+* pick up in office hr bookings
+
+### Action points
+* Opportunity for more interaction after reading week break, for ideas see: [IDEAS](https://reflect.ucl.ac.uk/ideas/)
+
+## 01-26 Week 3 
+### Discussion points
+* Re-cap of pointers went well
+
+### Action points
+* Avoid explaining a new task just before a break
+* Consider an exercise where matrix size is modified
+
 ## 01-19 Week 2
 ### Discussion points
 * Some students not engaging with the activities in the session. 1 person playong solitaire throughout, another with a blank screen.
