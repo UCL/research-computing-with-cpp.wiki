@@ -3,6 +3,14 @@
 
 ### Action points
 
+## 02-23 Week 6 
+### Discussion points
+* Attendance has dropped to ~25%
+* Recognition that this is a bit of a weird week re: content
+
+### Action points
+* explore introducing some content earlier at relevant points e.g. leaks/valgrind when discussing pointers
+
 ## 02-09 Week 5 
 ### Discussion points
 * numbers dropping off - clashes with assignment
